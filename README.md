@@ -109,13 +109,13 @@
 <div align="center">
 
   <!-- GitHub Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=ulqrix&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=ulqrix&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="trophies" />
 
   <br/><br/>
 
   <!-- Stats & Top Languages (Radical Purple Theme) -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ulqrix&show_icons=true&theme=radical&hide_border=true&title_color=cba6f7&text_color=e0def4&icon_color=cba6f7&bg_color=0f0e17" width="48.5%" alt="GitHub activity statistics for ulqrix" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ulqrix&layout=compact&theme=radical&hide_border=true&title_color=cba6f7&text_color=e0def4&icon_color=cba6f7&bg_color=0f0e17" width="48.5%" alt="Most used programming languages for ulqrix" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ulqrix&show_icons=true&theme=radical&hide_border=true&title_color=cba6f7&text_color=e0def4&icon_color=cba6f7&bg_color=0f0e17" width="48.5%" alt="GitHub activity statistics for ulqrix" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ulqrix&layout=compact&theme=radical&hide_border=true&title_color=cba6f7&text_color=e0def4&icon_color=cba6f7&bg_color=0f0e17" width="48.5%" alt="Most used programming languages for ulqrix" />
 
   <br/><br/>
 
