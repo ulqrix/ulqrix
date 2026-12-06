@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Epic Shadow Monarch Cylinder Header -->
-  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:000000,45:12072b,80:2e0854,100:8a2be2&height=220&section=header&text=HIEU%20NGUYEN&fontSize=70&fontAlignY=45&fontColor=cba6f7&desc=%E2%9A%94%EF%B8%8F%20MONARCH%20OF%20SHADOWS%20%7C%20AWAKENED%20DEV%20SYSTEM%20%E2%9A%94%EF%B8%8F&descAlignY=68&descSize=16&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:000000,45:12072b,80:2e0854,100:8a2be2&height=220&section=header&text=HIEU%20NGUYEN&fontSize=70&fontAlignY=45&fontColor=cba6f7&desc=%E2%9A%94%EF%B8%8F%20MONARCH%20OF%20SHADOWS%20%7C%20AWAKENED%20DEV%20SYSTEM%20%E2%9A%94%EF%B8%8F&descAlignY=68&descSize=16&descAlign=50" width="100%" alt="Hieu Nguyen - Monarch of Shadows | Awakened Dev System" />
 
   <!-- Animated Terminal Typing -->
   <p align="center">
@@ -17,9 +17,9 @@
 
   <!-- Status Badges -->
   <p align="center">
-    <a href="mailto:nguyenhhieu160402@gmail.com"><img src="https://img.shields.io/badge/PLAYER-ulqrix-8a2be2?style=for-the-badge&logo=github&logoColor=white" /></a>
-    <img src="https://img.shields.io/badge/GUILD-SHADOW%20ARMY-4c1d95?style=for-the-badge&logo=ghost&logoColor=cba6f7" />
-    <img src="https://img.shields.io/badge/ZONE-VIETNAM%20%5BHAN%5D-1e1b4b?style=for-the-badge&logo=target&logoColor=white" />
+    <a href="mailto:nguyenhhieu160402@gmail.com"><img src="https://img.shields.io/badge/PLAYER-ulqrix-8a2be2?style=for-the-badge&logo=github&logoColor=white" alt="Player: ulqrix" /></a>
+    <img src="https://img.shields.io/badge/GUILD-SHADOW%20ARMY-4c1d95?style=for-the-badge&logo=ghost&logoColor=cba6f7" alt="Guild: Shadow Army" />
+    <img src="https://img.shields.io/badge/ZONE-VIETNAM%20%5BHAN%5D-1e1b4b?style=for-the-badge&logo=target&logoColor=white" alt="Zone: Vietnam, Hanoi" />
   </p>
 
   <!-- Visitor Counter - Hunter Association HUD -->
@@ -137,15 +137,15 @@
 
   <p>
     <a href="mailto:nguyenhhieu160402@gmail.com">
-      <img src="https://img.shields.io/badge/ENCRYPTED_TELEPATHY-nguyenhhieu160402%40gmail.com-2e0854?style=for-the-badge&logo=gmail&logoColor=cba6f7" />
+      <img src="https://img.shields.io/badge/ENCRYPTED_TELEPATHY-nguyenhhieu160402%40gmail.com-2e0854?style=for-the-badge&logo=gmail&logoColor=cba6f7" alt="Email nguyenhhieu160402@gmail.com" />
     </a>
     <a href="https://github.com/ulqrix">
-      <img src="https://img.shields.io/badge/HUNTER_REGISTRY-ulqrix-12072b?style=for-the-badge&logo=github&logoColor=cba6f7" />
+      <img src="https://img.shields.io/badge/HUNTER_REGISTRY-ulqrix-12072b?style=for-the-badge&logo=github&logoColor=cba6f7" alt="GitHub profile: ulqrix" />
     </a>
   </p>
 
   <sub>⚔️ <i>"The weak are consumed. The strong conquer the gate. ARISE."</i> ⚔️</sub>
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12072b,100:000000&height=25&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12072b,100:000000&height=25&section=footer" width="100%" alt="" />
 
 </div>
