@@ -1,8 +1,8 @@
 {
   "login": "ulqrix",
   "level": 2,
-  "overall": "D",
-  "overallPercentile": 0.5903415828669021,
+  "overall": "C",
+  "overallPercentile": 0.6024155348452134,
   "layout": "default",
   "class": {
     "name": "Illusionist",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 8,
+      "value": 11,
       "rank": "E",
-      "percentile": 0.1577504689141393
+      "percentile": 0.19851234131554507
     },
     {
       "code": "AGI",
-      "value": 2,
+      "value": 4,
       "rank": "C",
-      "percentile": 0.6757751394741894
+      "percentile": 0.7264678925031302
     },
     {
       "code": "INT",
@@ -49,6 +49,20 @@
     }
   ],
   "events": [
+    {
+      "kind": "overall",
+      "subject": "Overall rank",
+      "from": "D",
+      "to": "C",
+      "at": "2026-12-06T11:41:52.517Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "quickdraw",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-06T11:41:52.517Z"
+    },
     {
       "kind": "overall",
       "subject": "Overall rank",
@@ -90,42 +104,28 @@
       "from": "E",
       "to": "B",
       "at": "2026-12-05T11:44:33.014Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "quickdraw",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-05T11:44:33.014Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-05T03:24:57.895Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 1,
-      "value": 2
+      "value": 4
     },
     {
       "id": "quickdraw",
-      "tier": 1,
-      "value": 3
+      "tier": 2,
+      "value": 5
     },
     {
       "id": "yolo",
       "tier": 1,
-      "value": 2
+      "value": 4
     },
     {
       "id": "relentless",
       "tier": 0,
-      "value": 8
+      "value": 11
     },
     {
       "id": "unbroken",
@@ -139,13 +139,13 @@
     },
     {
       "id": "early-bird",
-      "tier": 2,
-      "value": 25
+      "tier": 1,
+      "value": 18
     },
     {
       "id": "weekend-warrior",
       "tier": 3,
-      "value": 80
+      "value": 84
     },
     {
       "id": "gate-opener",
@@ -195,7 +195,7 @@
     {
       "id": "berserker",
       "tier": 0,
-      "value": 7
+      "value": 9
     },
     {
       "id": "diligent",
@@ -261,5 +261,5 @@
       "contribute"
     ]
   },
-  "syncedAt": "2026-12-06T02:14:09.941Z"
+  "syncedAt": "2026-12-06T11:41:52.517Z"
 }
