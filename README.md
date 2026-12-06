@@ -27,9 +27,57 @@
     <img src="https://komarev.com/ghpvc/?username=ulqrix&label=%E2%9A%94%EF%B8%8F+DUNGEON+VISITORS&color=8a2be2&style=flat-square" alt="Dungeon Visitors" />
   </p>
 
+
+  <p align="center">
+    <a href="#player-profile">Profile</a> ·
+    <a href="#project-archive">Projects</a> ·
+    <a href="#system-status">System</a> ·
+    <a href="#arsenal">Stack</a> ·
+    <a href="#achievements">Achievements</a> ·
+    <a href="#contact">Contact</a>
+  </p>
+
 </div>
 
 ---
+
+<a name="player-profile"></a>
+
+### 👤 `[PLAYER_PROFILE]`
+
+I'm **Hieu Nguyen** — **ulqrix** on GitHub — based in **Hanoi, Vietnam**. This is my dev corner for small applications, tools, and open-source explorations.
+
+- 🧩 **Under the hood:** reverse engineering and understanding how software works.
+- 🤖 **AI & tooling:** coding models, AI-assisted workflows, and developer toolchains.
+- 🎨 **On the surface:** web interfaces, desktop tools, and UI customization.
+
+---
+
+<a name="project-archive"></a>
+
+### 🗂️ `[PROJECT_ARCHIVE]`
+
+Learning projects and public codebases worth a closer look. Forks are labelled; the original projects are credited in their repositories.
+
+| Repository | What you'll find |
+| :--- | :--- |
+| **[Test1 / RSA Desktop Lab](https://github.com/ulqrix/Test1)**<br/><sub>LEARNING PROJECT · C# / WPF</sub> | An educational desktop app exploring RSA key generation and text encryption/decryption, with file loading and saving. Built for .NET Framework 4.7.2. |
+| **[fake](https://github.com/ulqrix/fake)**<br/><sub>LOCAL / OFFLINE PACKAGE</sub> | A browser-game package with a local Node.js server and offline web-app files. |
+| **[reverse-skill](https://github.com/ulqrix/reverse-skill)**<br/><sub>FORK · AI TOOLING / SECURITY RESEARCH</sub> | AI-assisted routing and toolchain setup for reverse engineering and authorized security research. |
+| **[antigravity-custom-theme-mod](https://github.com/ulqrix/antigravity-custom-theme-mod)**<br/><sub>FORK · INTERFACE CUSTOMIZATION</sub> | Animated backgrounds, a boot HUD, and glass effects for Antigravity. |
+| **[CustomizeLib](https://github.com/ulqrix/CustomizeLib)**<br/><sub>FORK · C# / GAME CUSTOMIZATION</sub> | The PVZRH customization codebase — part of my C# and game-tooling explorations. |
+
+<details>
+<summary><b>📚 More open-source explorations</b></summary>
+
+- **[Qwen2.5-Coder](https://github.com/ulqrix/Qwen2.5-Coder)** — a fork of the Qwen team's coding-model repository.
+- **[KuroCat](https://github.com/ulqrix/KuroCat)** — a fork of an open-source desktop cat and OBS overlay project.
+
+</details>
+
+---
+
+<a name="system-status"></a>
 
 <div align="center">
   <h2>🗡️ ［ S Y S T E M ］ ＳＴＡＴＵＳ　ＷＩＮＤＯＷ</h2>
@@ -92,6 +140,8 @@
 
 ---
 
+<a name="arsenal"></a>
+
 ### 🔮 `[PLAYER_INVENTORY_&_ARSENAL]`
 
 <div align="center">
@@ -104,9 +154,17 @@
 
 ---
 
+<a name="achievements"></a>
+
 ### 🏆 `[HUNTER_ACHIEVEMENTS_&_DUNGEON_STATS]`
 
 <div align="center">
+
+  <p align="center">
+    <a href="https://github.com/ulqrix?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="84" alt="GitHub achievement: YOLO" /></a>
+    <a href="https://github.com/ulqrix?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="84" alt="GitHub achievement: Quickdraw" /></a>
+    <br/><sub>YOLO · Quickdraw — click a badge to view it on GitHub.</sub>
+  </p>
 
   <!-- GitHub Trophies -->
   <img src="https://trophy.ryglcloud.net/?username=ulqrix&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="trophies" />
@@ -130,6 +188,8 @@
 </div>
 
 ---
+
+<a name="contact"></a>
 
 ### 📜 `[HUNTER_COMMUNICATION_RELAY]`
 
