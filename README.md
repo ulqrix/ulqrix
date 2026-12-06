@@ -61,8 +61,6 @@ Learning projects and public codebases worth a closer look. Forks are labelled; 
 
 | Repository | What you'll find |
 | :--- | :--- |
-| **[Test1 / RSA Desktop Lab](https://github.com/ulqrix/Test1)**<br/><sub>LEARNING PROJECT · C# / WPF</sub> | An educational desktop app exploring RSA key generation and text encryption/decryption, with file loading and saving. Built for .NET Framework 4.7.2. |
-| **[fake](https://github.com/ulqrix/fake)**<br/><sub>LOCAL / OFFLINE PACKAGE</sub> | A browser-game package with a local Node.js server and offline web-app files. |
 | **[reverse-skill](https://github.com/ulqrix/reverse-skill)**<br/><sub>FORK · AI TOOLING / SECURITY RESEARCH</sub> | AI-assisted routing and toolchain setup for reverse engineering and authorized security research. |
 | **[antigravity-custom-theme-mod](https://github.com/ulqrix/antigravity-custom-theme-mod)**<br/><sub>FORK · INTERFACE CUSTOMIZATION</sub> | Animated backgrounds, a boot HUD, and glass effects for Antigravity. |
 | **[CustomizeLib](https://github.com/ulqrix/CustomizeLib)**<br/><sub>FORK · C# / GAME CUSTOMIZATION</sub> | The PVZRH customization codebase — part of my C# and game-tooling explorations. |
