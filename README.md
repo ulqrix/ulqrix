@@ -98,7 +98,7 @@
 
 | Class Weapons (Languages) | Magic Formations (Frameworks) | Shadow Vaults (Storage & Cloud) | Artifact Tools (DevOps) |
 | :---: | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=cs,cpp,js,ts,php,py" /><br/><sub>C# • C++ • JS • TS • PHP • Python</sub> | <img src="https://skillicons.dev/icons?i=laravel,nodejs,react,tailwind,wordpress" /><br/><sub>Laravel • Node.js • React • Tailwind • WordPress</sub> | <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,cloudflare,vercel" /><br/><sub>Postgres • MySQL • Supabase • Cloudflare • Vercel</sub> | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,powershell,vscode" /><br/><sub>Git • GitHub • Docker • Linux • PS • VS Code</sub> |
+| <img src="https://skillicons.dev/icons?i=cs,cpp,js,ts,php,py" alt="" /><br/><sub>C# • C++ • JS • TS • PHP • Python</sub> | <img src="https://skillicons.dev/icons?i=laravel,nodejs,react,tailwind,wordpress" alt="" /><br/><sub>Laravel • Node.js • React • Tailwind • WordPress</sub> | <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,cloudflare,vercel" alt="" /><br/><sub>Postgres • MySQL • Supabase • Cloudflare • Vercel</sub> | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,powershell,vscode" alt="" /><br/><sub>Git • GitHub • Docker • Linux • PS • VS Code</sub> |
 
 </div>
 
@@ -114,18 +114,18 @@
   <br/><br/>
 
   <!-- Stats & Top Languages (Radical Purple Theme) -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ulqrix&show_icons=true&theme=radical&hide_border=true&title_color=cba6f7&text_color=e0def4&icon_color=cba6f7&bg_color=0f0e17" width="48.5%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ulqrix&layout=compact&theme=radical&hide_border=true&title_color=cba6f7&text_color=e0def4&icon_color=cba6f7&bg_color=0f0e17" width="48.5%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ulqrix&show_icons=true&theme=radical&hide_border=true&title_color=cba6f7&text_color=e0def4&icon_color=cba6f7&bg_color=0f0e17" width="48.5%" alt="GitHub activity statistics for ulqrix" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ulqrix&layout=compact&theme=radical&hide_border=true&title_color=cba6f7&text_color=e0def4&icon_color=cba6f7&bg_color=0f0e17" width="48.5%" alt="Most used programming languages for ulqrix" />
 
   <br/><br/>
 
   <!-- Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ulqrix&theme=radical&hide_border=true&ring=cba6f7&fire=cba6f7&currStreakLabel=cba6f7&background=0f0e17" width="98%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ulqrix&theme=radical&hide_border=true&ring=cba6f7&fire=cba6f7&currStreakLabel=cba6f7&background=0f0e17" width="98%" alt="GitHub contribution streak for ulqrix" />
 
   <br/><br/>
 
   <!-- 3D Contribution Activity Graph -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ulqrix&theme=radical" width="98%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ulqrix&theme=radical" width="98%" alt="GitHub contribution activity for ulqrix" />
 
 </div>
 
