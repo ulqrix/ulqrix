@@ -2,7 +2,7 @@
   "login": "ulqrix",
   "level": 2,
   "overall": "C",
-  "overallPercentile": 0.6024155348452134,
+  "overallPercentile": 0.6038017732802358,
   "layout": "default",
   "class": {
     "name": "Illusionist",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 11,
+      "value": 12,
       "rank": "E",
-      "percentile": 0.19851234131554507
+      "percentile": 0.2113215111679289
     },
     {
       "code": "AGI",
@@ -125,7 +125,7 @@
     {
       "id": "relentless",
       "tier": 0,
-      "value": 11
+      "value": 12
     },
     {
       "id": "unbroken",
@@ -140,12 +140,12 @@
     {
       "id": "early-bird",
       "tier": 1,
-      "value": 18
+      "value": 17
     },
     {
       "id": "weekend-warrior",
       "tier": 3,
-      "value": 84
+      "value": 81
     },
     {
       "id": "gate-opener",
@@ -200,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 10
+      "value": 11
     },
     {
       "id": "daily-grinder",
@@ -285,5 +285,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-09T20:35:50.970Z"
+  "syncedAt": "2026-12-10T09:23:12.021Z"
 }
