@@ -30,6 +30,7 @@
 
   <p align="center">
     <a href="#player-profile">Profile</a> ·
+    <a href="#shadow-egg">Egg</a> ·
     <a href="#project-archive">Projects</a> ·
     <a href="#system-status">System</a> ·
     <a href="#arsenal">Stack</a> ·
@@ -50,6 +51,30 @@ I'm **Hieu Nguyen** — **ulqrix** on GitHub — based in **Hanoi, Vietnam**. Th
 - 🧩 **Under the hood:** reverse engineering and understanding how software works.
 - 🤖 **AI & tooling:** coding models, AI-assisted workflows, and developer toolchains.
 - 🎨 **On the surface:** web interfaces, desktop tools, and UI customization.
+
+---
+
+<a name="shadow-egg"></a>
+
+### 🥚 `[SHADOW_INCUBATOR]`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="egg/incubator-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="egg/incubator-light.svg">
+    <img src="egg/incubator-dark.svg" width="100%" alt="UMBRA — Shadow Egg Incubator">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ulqrix/ulqrix/issues/new?title=egg%3Awarm&amp;body=Click+%22Submit+new+issue%22+to+warm+UMBRA%27s+Shadow+Egg+%F0%9F%94%A5"><img src="https://img.shields.io/badge/%F0%9F%94%A5_WARM_EGG-%2B20_XP-8a2be2?style=for-the-badge&amp;labelColor=12072b" alt="Warm Egg (+20 XP)" /></a>
+  <a href="https://github.com/ulqrix/ulqrix/issues/new?title=egg%3Afeed&amp;body=Click+%22Submit+new+issue%22+to+feed+UMBRA+Shadow+Mana+%F0%9F%8D%96"><img src="https://img.shields.io/badge/%F0%9F%8D%96_FEED_MANA-%2B15_XP-7c3aed?style=for-the-badge&amp;labelColor=12072b" alt="Feed Mana (+15 XP)" /></a>
+  <a href="https://github.com/ulqrix/ulqrix/issues/new?title=egg%3Apet&amp;body=Click+%22Submit+new+issue%22+to+pet+UMBRA+%E2%9C%A8"><img src="https://img.shields.io/badge/%E2%9C%A8_PET_UMBRA-%2B10_XP-6d28d9?style=for-the-badge&amp;labelColor=12072b" alt="Pet Familiar (+10 XP)" /></a>
+</p>
+
+<p align="center">
+  <sub>🥚 <i>Every GitHub commit warms &amp; evolves <b>UMBRA</b> automatically (+15 XP/contrib) — or click a button above &amp; submit the issue to help hatch the egg!</i></sub>
+</p>
 
 ---
 

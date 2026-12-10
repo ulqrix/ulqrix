@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="316" viewBox="0 0 860 316" role="img" aria-label="UMBRA - Shadow Egg (Stage 0/5, 30 XP)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8ff"/>
+      <stop offset="100%" stop-color="#efe8ff"/>
+    </linearGradient>
+    <linearGradient id="eggGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="petGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="xpGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="60%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <radialGradient id="chamberGlow" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="xpClip">
+      <rect x="296" y="122" width="520" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: 'Segoe UI', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes eggWobble {
+      0%, 100% { transform: rotate(0deg); }
+      20% { transform: translateY(-2px) rotate(-4.5deg); }
+      40% { transform: rotate(4deg); }
+      55% { transform: translateY(-1px) rotate(-2deg); }
+      70% { transform: rotate(0deg); }
+    }
+    @keyframes eggShake {
+      0%, 60%, 100% { transform: rotate(0deg); }
+      65% { transform: translate(-2px, -2px) rotate(-5.5deg); }
+      72% { transform: translate(2px, -2px) rotate(5.5deg); }
+      80% { transform: translate(-1px, -1px) rotate(-3deg); }
+      88% { transform: translate(1px, 0px) rotate(2deg); }
+    }
+    @keyframes shellLid {
+      0%, 60%, 100% { transform: translate(0, 0) rotate(0deg); }
+      72% { transform: translate(0, -5px) rotate(-4deg); }
+      84% { transform: translate(0, -2px) rotate(2deg); }
+    }
+    @keyframes floatIdle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes shadowPulse {
+      0%, 100% { opacity: 0.25; transform: scale(1); }
+      50% { opacity: 0.48; transform: scale(1.06); }
+    }
+    @keyframes runeGlow {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes eyeBlink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      96% { transform: scaleY(0.12); }
+    }
+    @keyframes moteRise {
+      0% { transform: translateY(18px); opacity: 0; }
+      25% { opacity: 0.85; }
+      80% { opacity: 0.6; }
+      100% { transform: translateY(-48px); opacity: 0; }
+    }
+    @keyframes wingL {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(10deg); }
+    }
+    @keyframes wingR {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-10deg); }
+    }
+    @keyframes tailWag {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(7deg); }
+    }
+    @keyframes haloSpin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .egg-wobble { animation: eggWobble 3.4s ease-in-out infinite; transform-origin: 0 38px; }
+    .egg-shake { animation: eggShake 2.6s ease-in-out infinite; transform-origin: 0 38px; }
+    .shell-lid { animation: shellLid 2.6s ease-in-out infinite; transform-origin: 0 -10px; }
+    .float-idle { animation: floatIdle 3s ease-in-out infinite; }
+    .shadow-pulse { animation: shadowPulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .rune-glow { animation: runeGlow 2.2s ease-in-out infinite; }
+    .eye-blink { animation: eyeBlink 4.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .wing-left { animation: wingL 2.2s ease-in-out infinite; transform-origin: -18px 0; }
+    .wing-right { animation: wingR 2.2s ease-in-out infinite; transform-origin: 18px 0; }
+    .tail-wag { animation: tailWag 2.8s ease-in-out infinite; transform-origin: 24px 18px; }
+    .halo-spin { animation: haloSpin 14s linear infinite; transform-origin: 0 -26px; }
+    .m1 { animation: moteRise 3.2s linear infinite; }
+    .m2 { animation: moteRise 4.1s linear 0.9s infinite; }
+    .m3 { animation: moteRise 3.7s linear 1.8s infinite; }
+    .m4 { animation: moteRise 4.5s linear 2.4s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="856" height="312" rx="16" fill="url(#bgGrad)" stroke="#cbb8f5" stroke-width="2"/>
+  <!-- Corner Accents -->
+  <path d="M 18 2 L 2 2 L 2 18 M 842 2 L 858 2 L 858 18 M 2 298 L 2 314 L 18 314 M 858 298 L 858 314 L 842 314"
+        fill="none" stroke="#7c3aed" stroke-width="2.5" opacity="0.85"/>
+
+  <!-- Left Incubator Chamber -->
+  <rect x="18" y="18" width="246" height="280" rx="12" fill="#ffffff" stroke="#cbb8f5" stroke-width="1.5"/>
+  <rect x="18" y="18" width="246" height="280" rx="12" fill="url(#chamberGlow)"/>
+
+  <!-- Chamber Top Tag -->
+  <text x="141" y="39" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.6" fill="#6d28d9">SHADOW INCUBATOR</text>
+  <line x1="48" y1="47" x2="234" y2="47" stroke="#cbb8f5" stroke-width="1" opacity="0.7"/>
+
+  <!-- Altar Ring -->
+  <ellipse cx="135" cy="222" rx="74" ry="18" fill="none" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.55"/>
+  <ellipse cx="135" cy="222" rx="54" ry="12" fill="none" stroke="#0284c7" stroke-width="1" opacity="0.4"/>
+
+  <!-- Rising Mana Particles -->
+  <circle cx="72" cy="200" r="2.5" fill="#6d28d9" class="m1"/>
+  <circle cx="198" cy="192" r="2.2" fill="#0284c7" class="m2"/>
+  <circle cx="96" cy="164" r="1.8" fill="#b45309" class="m3"/>
+  <circle cx="176" cy="158" r="2.3" fill="#6d28d9" class="m4"/>
+
+  <!-- Creature / Egg -->
+  
+      <g transform="translate(135, 162)">
+        <ellipse cx="0" cy="56" rx="46" ry="10" fill="#7c3aed" opacity="0.22" class="shadow-pulse"/>
+        <g class="egg-wobble">
+          <!-- Egg Body -->
+          <path d="M 0 -58 C 34 -58 50 -14 48 18 C 46 44 26 54 0 54 C -26 54 -46 44 -48 18 C -50 -14 -34 -58 0 -58 Z"
+                fill="url(#eggGrad)" stroke="#7c3aed" stroke-width="2.2"/>
+          <!-- Inner highlight -->
+          <path d="M -18 -40 C -28 -22 -32 4 -26 24" fill="none" stroke="#ddd6fe" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+          <!-- Arcane Runes on shell -->
+          <g stroke="#7c3aed" stroke-width="1.8" fill="none" opacity="0.9" class="rune-glow">
+            <path d="M 0 -30 L 10 -14 L 0 2 L -10 -14 Z"/>
+            <circle cx="0" cy="-14" r="3.2" fill="#38bdf8" stroke="none"/>
+            <path d="M -24 6 L -14 14 L -22 24"/>
+            <path d="M 24 6 L 14 14 L 22 24"/>
+            <path d="M -12 34 Q 0 26 12 34"/>
+          </g>
+          <!-- Shell spots -->
+          <ellipse cx="22" cy="-22" rx="5" ry="7" transform="rotate(-18 22 -22)" fill="#2e1065" opacity="0.55"/>
+          <ellipse cx="-26" cy="-8" rx="4" ry="6" transform="rotate(14 -26 -8)" fill="#2e1065" opacity="0.55"/>
+        </g>
+      </g>
+
+  <!-- Speech / Status Pill at bottom of chamber -->
+  <rect x="30" y="254" width="222" height="32" rx="8" fill="#faf8ff" stroke="#cbb8f5" stroke-width="1"/>
+  <text x="141" y="274" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1e1638">*wobble...* Warm me with commits!</text>
+
+  <!-- Right HUD Panel -->
+  <!-- Header Row -->
+  <text x="296" y="42" font-size="11" font-weight="700" letter-spacing="1.5" fill="#6d28d9">[ SYSTEM // FAMILIAR STATUS ]</text>
+  <rect x="738" y="24" width="78" height="24" rx="6" fill="#7c3aed" opacity="0.2" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="777" y="40" text-anchor="middle" font-size="11.5" font-weight="800" fill="#6d28d9">RANK E</text>
+
+  <!-- Name + Stage + Mood -->
+  <text x="296" y="76" font-size="25" font-weight="800" fill="#1e1638">UMBRA</text>
+  <text x="410" y="75" font-size="13" font-weight="700" fill="#0284c7">Shadow Egg · Trứng Bóng Đêm</text>
+
+  <text x="296" y="96" font-size="11.5" fill="#5f5482">Stage 0/5 · Age: Day 1 · Owner: @ulqrix</text>
+  <rect x="706" y="80" width="110" height="22" rx="11" fill="#15803d" fill-opacity="0.16" stroke="#15803d" stroke-width="1"/>
+  <text x="761" y="95" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">RADIANT</text>
+
+  <!-- Hatch / Evolution Progress Bar -->
+  <text x="296" y="116" font-size="11" font-weight="700" fill="#1e1638">HATCH PROGRESS</text>
+  <text x="816" y="116" text-anchor="end" font-size="11" font-weight="700" fill="#6d28d9">30 / 100 XP (30%)</text>
+  <rect x="296" y="122" width="520" height="14" rx="7" fill="#e4daf9"/>
+  <rect x="296" y="122" width="156" height="14" rx="7" fill="url(#xpGrad)" clip-path="url(#xpClip)"/>
+
+  <!-- 3 Tamagotchi Vital Bars -->
+  <!-- Warmth -->
+  <g transform="translate(296, 152)">
+    <rect x="0" y="0" width="166" height="52" rx="9" fill="#ffffff" stroke="#cbb8f5" stroke-width="1.2"/>
+    <text x="12" y="20" font-size="10" font-weight="700" fill="#5f5482">WARMTH</text>
+    <text x="154" y="20" text-anchor="end" font-size="11" font-weight="800" fill="#be123c">88%</text>
+    <rect x="6" y="32" width="154" height="10" rx="5" fill="#e4daf9"/>
+    <rect x="6" y="32" width="136" height="10" rx="5" fill="#be123c"/>
+  </g>
+
+  <!-- Energy / Mana -->
+  <g transform="translate(473, 152)">
+    <rect x="0" y="0" width="166" height="52" rx="9" fill="#ffffff" stroke="#cbb8f5" stroke-width="1.2"/>
+    <text x="12" y="20" font-size="10" font-weight="700" fill="#5f5482">MANA</text>
+    <text x="154" y="20" text-anchor="end" font-size="11" font-weight="800" fill="#0284c7">85%</text>
+    <rect x="6" y="32" width="154" height="10" rx="5" fill="#e4daf9"/>
+    <rect x="6" y="32" width="131" height="10" rx="5" fill="#0284c7"/>
+  </g>
+
+  <!-- Bond / Mood -->
+  <g transform="translate(650, 152)">
+    <rect x="0" y="0" width="166" height="52" rx="9" fill="#ffffff" stroke="#cbb8f5" stroke-width="1.2"/>
+    <text x="12" y="20" font-size="10" font-weight="700" fill="#5f5482">BOND</text>
+    <text x="154" y="20" text-anchor="end" font-size="11" font-weight="800" fill="#15803d">82%</text>
+    <rect x="6" y="32" width="154" height="10" rx="5" fill="#e4daf9"/>
+    <rect x="6" y="32" width="126" height="10" rx="5" fill="#15803d"/>
+  </g>
+
+  <!-- Evolution Roadmap -->
+  <text x="296" y="226" font-size="10" font-weight="700" letter-spacing="1.2" fill="#5f5482">EVOLUTION PATH</text>
+  
+      <g>
+        <line x1="328" y1="244" x2="403" y2="244" stroke="#e4daf9" stroke-width="2.5"/>
+        <circle cx="318" cy="244" r="8.5" fill="#0284c7" stroke="#6d28d9" stroke-width="2"/>
+        <circle cx="318" cy="244" r="13" fill="none" stroke="#0284c7" stroke-width="1.2" opacity="0.65" class="shadow-pulse"/>
+        <text x="318" y="264" text-anchor="middle" font-size="9" font-weight="700" fill="#1e1638">EGG</text>
+      </g>
+      <g>
+        <line x1="423" y1="244" x2="498" y2="244" stroke="#e4daf9" stroke-width="2.5"/>
+        <circle cx="413" cy="244" r="6.5" fill="#e4daf9" stroke="#cbb8f5" stroke-width="2"/>
+        
+        <text x="413" y="264" text-anchor="middle" font-size="9" font-weight="600" fill="#5f5482">CRACK</text>
+      </g>
+      <g>
+        <line x1="518" y1="244" x2="593" y2="244" stroke="#e4daf9" stroke-width="2.5"/>
+        <circle cx="508" cy="244" r="6.5" fill="#e4daf9" stroke="#cbb8f5" stroke-width="2"/>
+        
+        <text x="508" y="264" text-anchor="middle" font-size="9" font-weight="600" fill="#5f5482">KIT</text>
+      </g>
+      <g>
+        <line x1="613" y1="244" x2="688" y2="244" stroke="#e4daf9" stroke-width="2.5"/>
+        <circle cx="603" cy="244" r="6.5" fill="#e4daf9" stroke="#cbb8f5" stroke-width="2"/>
+        
+        <text x="603" y="264" text-anchor="middle" font-size="9" font-weight="600" fill="#5f5482">FAMILIAR</text>
+      </g>
+      <g>
+        <line x1="708" y1="244" x2="783" y2="244" stroke="#e4daf9" stroke-width="2.5"/>
+        <circle cx="698" cy="244" r="6.5" fill="#e4daf9" stroke="#cbb8f5" stroke-width="2"/>
+        
+        <text x="698" y="264" text-anchor="middle" font-size="9" font-weight="600" fill="#5f5482">WYVERN</text>
+      </g>
+      <g>
+        
+        <circle cx="793" cy="244" r="6.5" fill="#e4daf9" stroke="#cbb8f5" stroke-width="2"/>
+        
+        <text x="793" y="264" text-anchor="middle" font-size="9" font-weight="600" fill="#5f5482">MONARCH</text>
+      </g>
+
+  <!-- Footer Telemetry -->
+  <line x1="296" y1="276" x2="816" y2="276" stroke="#cbb8f5" stroke-width="1" opacity="0.7"/>
+  <text x="296" y="295" font-size="10.5" fill="#5f5482">Activity: +2 contribs · Streak: 0d · Care: 0x</text>
+  <text x="816" y="295" text-anchor="end" font-size="10.5" fill="#6d28d9">Last care: @ulqrix (adopt)</text>
+</svg>

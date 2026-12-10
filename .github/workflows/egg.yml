@@ -1,0 +1,68 @@
+name: Shadow Egg Incubator
+
+on:
+  schedule:
+    - cron: "22 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Optional care action (sync, warm, feed, pet, reset)"
+        required: false
+        default: "sync"
+        type: choice
+        options:
+          - sync
+          - warm
+          - feed
+          - pet
+          - reset
+  issues:
+    types: [opened]
+  push:
+    branches: [main]
+    paths:
+      - "scripts/egg-update.mjs"
+      - "egg/state.json"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: shadow-egg
+  cancel-in-progress: false
+
+jobs:
+  incubate:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'egg:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Update Shadow Egg & Render SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EGG_OWNER: ulqrix
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_ACTOR: ${{ github.actor }}
+          DISPATCH_ACTION: ${{ inputs.action }}
+        run: node scripts/egg-update.mjs
+
+      - name: Commit updated egg state & SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add egg/state.json egg/incubator-dark.svg egg/incubator-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(egg): update Shadow Incubator [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
