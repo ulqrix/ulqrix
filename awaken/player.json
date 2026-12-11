@@ -51,6 +51,13 @@
   "events": [
     {
       "kind": "achievement",
+      "subject": "collector",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-11T23:15:29.384Z"
+    },
+    {
+      "kind": "achievement",
       "subject": "boss-slayer",
       "from": "0",
       "to": "1",
@@ -96,13 +103,6 @@
       "subject": "yolo",
       "from": "0",
       "to": "1",
-      "at": "2026-12-06T02:14:09.941Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "early-bird",
-      "from": "0",
-      "to": "2",
       "at": "2026-12-06T02:14:09.941Z"
     }
   ],
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 6
+      "value": 8
     },
     {
       "id": "boss-slayer",
@@ -229,12 +229,17 @@
     },
     {
       "id": "collector",
-      "tier": 0,
-      "value": 3
+      "tier": 1,
+      "value": 4
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-11",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-10",
         "cleared": 1,
@@ -279,7 +284,7 @@
     "perfectDays": 1,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 6,
+    "questsDone": 8,
     "bosses": [
       "2026-11-30"
     ],
@@ -287,8 +292,9 @@
     "kinds": [
       "contribute",
       "commit",
-      "issue"
+      "issue",
+      "three"
     ]
   },
-  "syncedAt": "2026-12-11T05:45:14.300Z"
+  "syncedAt": "2026-12-11T23:15:29.384Z"
 }
