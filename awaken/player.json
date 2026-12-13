@@ -76,34 +76,6 @@
       "from": "1",
       "to": "2",
       "at": "2026-12-06T11:41:52.517Z"
-    },
-    {
-      "kind": "overall",
-      "subject": "Overall rank",
-      "from": "E",
-      "to": "D",
-      "at": "2026-12-06T02:14:09.941Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "AGI",
-      "from": "E",
-      "to": "C",
-      "at": "2026-12-06T02:14:09.941Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "pull-shark",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-06T02:14:09.941Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "yolo",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-06T02:14:09.941Z"
     }
   ],
   "achievements": [
@@ -236,6 +208,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-12",
+        "cleared": 0,
+        "total": 3
+      },
+      {
         "date": "2026-12-11",
         "cleared": 2,
         "total": 3
@@ -296,5 +273,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-12T14:39:01.176Z"
+  "syncedAt": "2026-12-13T05:54:47.669Z"
 }
