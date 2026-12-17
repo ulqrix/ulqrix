@@ -4,9 +4,9 @@
   "bornAt": "2026-12-10T07:50:00.000Z",
   "baselineContributions": 23,
   "bonusXp": 0,
-  "warmth": 52.86925754166667,
-  "energy": 43.44310905000001,
-  "bond": 66.33518395833335,
+  "warmth": 50.435599333333336,
+  "energy": 40.52271920000001,
+  "bond": 64.59685666666668,
   "interactions": {
     "warm": 0,
     "feed": 0,
@@ -33,7 +33,7 @@
     }
   ],
   "cooldowns": {},
-  "lastUpdatedAt": "2026-12-16T17:26:00.373Z",
+  "lastUpdatedAt": "2026-12-17T00:23:12.286Z",
   "lastStats": {
     "calendarTotal": 29,
     "commits": 12,
