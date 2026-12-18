@@ -2,7 +2,7 @@
   "login": "ulqrix",
   "level": 2,
   "overall": "C",
-  "overallPercentile": 0.6038017732802358,
+  "overallPercentile": 0.6049935157853538,
   "layout": "default",
   "class": {
     "name": "Illusionist",
@@ -25,9 +25,9 @@
     },
     {
       "code": "INT",
-      "value": 1,
+      "value": 2,
       "rank": "B",
-      "percentile": 0.7872854778967882
+      "percentile": 0.8091006482565466
     },
     {
       "code": "VIT",
@@ -66,7 +66,7 @@
     {
       "id": "quickdraw",
       "tier": 2,
-      "value": 5
+      "value": 6
     },
     {
       "id": "yolo",
@@ -96,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 3,
-      "value": 72
+      "value": 70
     },
     {
       "id": "gate-opener",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 11
+      "value": 12
     },
     {
       "id": "daily-grinder",
@@ -278,5 +278,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-18T00:23:35.837Z"
+  "syncedAt": "2026-12-18T09:24:05.098Z"
 }
