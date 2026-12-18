@@ -3,16 +3,28 @@
   "name": "UMBRA",
   "bornAt": "2026-12-10T07:50:00.000Z",
   "baselineContributions": 23,
-  "bonusXp": 0,
-  "warmth": 42.77192534722223,
-  "energy": 31.32631041666668,
-  "bond": 59.12280381944446,
+  "bonusXp": 20,
+  "warmth": 90.21709645833334,
+  "energy": 51.26051575000001,
+  "bond": 79.29792604166667,
   "interactions": {
-    "warm": 0,
+    "warm": 1,
     "feed": 0,
     "pet": 0
   },
   "recentLog": [
+    {
+      "actor": "ulqrix",
+      "action": "warm",
+      "at": "2026-12-18T05:34:56.887Z",
+      "deltaXp": 20
+    },
+    {
+      "actor": "ulqrix",
+      "action": "commit(+1)",
+      "at": "2026-12-18T05:34:56.887Z",
+      "deltaXp": 15
+    },
     {
       "actor": "ulqrix",
       "action": "commit(+3)",
@@ -32,15 +44,17 @@
       "deltaXp": 30
     }
   ],
-  "cooldowns": {},
-  "lastUpdatedAt": "2026-12-17T22:16:58.647Z",
+  "cooldowns": {
+    "ulqrix": "2026-12-18T05:34:56.887Z"
+  },
+  "lastUpdatedAt": "2026-12-18T05:34:56.887Z",
   "lastStats": {
-    "calendarTotal": 29,
+    "calendarTotal": 30,
     "commits": 12,
     "prs": 4,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "streakDays": 0,
-    "daysSinceLastCommit": 8
+    "streakDays": 1,
+    "daysSinceLastCommit": 0
   }
 }
