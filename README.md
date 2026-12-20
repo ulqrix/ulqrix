@@ -6,7 +6,7 @@
   <!-- Animated Terminal Typing -->
   <p align="center">
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=800&color=CBA6F7&center=true&vCenter=true&multiline=true&width=700&height=70&lines=%5B+SYSTEM+ALERT+%5D+Player+ulqrix+has+Awakened!;%5B+CLASS+%5D+Shadow+Monarch+%2F+Software+Architect;%22I+alone+level+up...++ARISE!%22;Reverse+Engineering+%E2%80%A2+AI+Toolchains+%E2%80%A2+High-Performance+Web" alt="Awaken System Typing" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2500&pause=800&color=CBA6F7&center=true&vCenter=true&multiline=true&width=760&height=120&lines=%5B+SYSTEM+ALERT+%5D+Player+ulqrix+has+Awakened!;%5B+CLASS+%5D+Shadow+Monarch+%2F+Software+Architect;%22I+alone+level+up...++ARISE!%22;Reverse+Engineering+%E2%80%A2+AI+Toolchains+%E2%80%A2+High-Performance+Web" alt="Awaken System Typing" />
     </a>
   </p>
 
