@@ -19,7 +19,7 @@
   <p align="center">
     <a href="mailto:nguyenhhieu160402@gmail.com"><img src="https://img.shields.io/badge/PLAYER-ulqrix-8a2be2?style=for-the-badge&logo=github&logoColor=white" alt="Player: ulqrix" /></a>
     <img src="https://img.shields.io/badge/GUILD-SHADOW%20ARMY-4c1d95?style=for-the-badge&logo=ghost&logoColor=cba6f7" alt="Guild: Shadow Army" />
-    <img src="https://img.shields.io/badge/ZONE-VIETNAM%20%5BHAN%5D-1e1b4b?style=for-the-badge&logo=target&logoColor=white" alt="Zone: Vietnam, Hanoi" />
+    <img src="https://img.shields.io/badge/ZONE-VIETNAM%20%5BBAC%20NINH%5D-1e1b4b?style=for-the-badge&logo=target&logoColor=white" alt="Zone: Bac Ninh, Vietnam" />
   </p>
 
   <!-- Profile View Counter (Today / Total + Clickable Analytics) -->
@@ -48,7 +48,7 @@
 
 ### 👤 `[PLAYER_PROFILE]`
 
-I'm **Hieu Nguyen** — **ulqrix** on GitHub — based in **Hanoi, Vietnam**. This is my dev corner for small applications, tools, and open-source explorations.
+I'm **Hieu Nguyen** — **ulqrix** on GitHub — based in **Bac Ninh, Vietnam**. This is my dev corner for small applications, tools, and open-source explorations.
 
 - 🧩 **Under the hood:** reverse engineering and understanding how software works.
 - 🤖 **AI & tooling:** coding models, AI-assisted workflows, and developer toolchains.
