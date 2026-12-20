@@ -22,9 +22,11 @@
     <img src="https://img.shields.io/badge/ZONE-VIETNAM%20%5BHAN%5D-1e1b4b?style=for-the-badge&logo=target&logoColor=white" alt="Zone: Vietnam, Hanoi" />
   </p>
 
-  <!-- Visitor Counter - Hunter Association HUD -->
+  <!-- Profile View Counter (Today / Total + Clickable Analytics) -->
   <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=ulqrix&label=%E2%9A%94%EF%B8%8F+DUNGEON+VISITORS&color=8a2be2&style=flat-square" alt="Dungeon Visitors" />
+    <a href="https://hits.sh/github.com/ulqrix/">
+      <img src="https://hits.sh/github.com/ulqrix.svg?view=today-total&amp;style=for-the-badge&amp;label=PROFILE%20VIEWS%20(TODAY%20%2F%20TOTAL)&amp;extraCount=36&amp;color=8a2be2&amp;labelColor=12072b" alt="Profile Views (Today / Total)" />
+    </a>
   </p>
 
 
