@@ -147,8 +147,8 @@
           </g>
           <!-- Peeking glowing eyes inside crack -->
           <g class="eye-blink">
-            <ellipse cx="-11" cy="-2" rx="4.5" ry="3.6" fill="#74c7ec"/>
-            <ellipse cx="11" cy="-2" rx="4.5" ry="3.6" fill="#74c7ec"/>
+            <ellipse cx="-11" cy="-2" rx="4.5" ry="1.8" fill="#74c7ec"/>
+            <ellipse cx="11" cy="-2" rx="4.5" ry="1.8" fill="#74c7ec"/>
             <circle cx="-10" cy="-3" r="1.2" fill="#ffffff"/>
             <circle cx="12" cy="-3" r="1.2" fill="#ffffff"/>
           </g>
@@ -159,7 +159,7 @@
 
   <!-- Speech / Status Pill at bottom of chamber -->
   <rect x="30" y="254" width="222" height="32" rx="8" fill="#0b0917" stroke="#3b1f6e" stroke-width="1"/>
-  <text x="141" y="274" text-anchor="middle" font-size="10.5" font-weight="600" fill="#ece8ff">Stomach rumbling for mana...</text>
+  <text x="141" y="274" text-anchor="middle" font-size="10.5" font-weight="600" fill="#ece8ff">*shiver...* Warm the egg!</text>
 
   <!-- Right HUD Panel -->
   <!-- Header Row -->
@@ -171,9 +171,9 @@
   <text x="296" y="76" font-size="25" font-weight="800" fill="#ece8ff">UMBRA</text>
   <text x="410" y="75" font-size="13" font-weight="700" fill="#74c7ec">Cracking Egg · Trứng Đang Nứt</text>
 
-  <text x="296" y="96" font-size="11.5" fill="#9e95be">Stage 1/5 · Age: Day 18 · Owner: @ulqrix</text>
-  <rect x="706" y="80" width="110" height="22" rx="11" fill="#f9e2af" fill-opacity="0.16" stroke="#f9e2af" stroke-width="1"/>
-  <text x="761" y="95" text-anchor="middle" font-size="10.5" font-weight="700" fill="#f9e2af">HUNGRY</text>
+  <text x="296" y="96" font-size="11.5" fill="#9e95be">Stage 1/5 · Age: Day 19 · Owner: @ulqrix</text>
+  <rect x="706" y="80" width="110" height="22" rx="11" fill="#74c7ec" fill-opacity="0.16" stroke="#74c7ec" stroke-width="1"/>
+  <text x="761" y="95" text-anchor="middle" font-size="10.5" font-weight="700" fill="#74c7ec">CHILLY</text>
 
   <!-- Hatch / Evolution Progress Bar -->
   <text x="296" y="116" font-size="11" font-weight="700" fill="#ece8ff">HATCH PROGRESS</text>
@@ -186,9 +186,9 @@
   <g transform="translate(296, 152)">
     <rect x="0" y="0" width="166" height="52" rx="9" fill="#120d24" stroke="#3b1f6e" stroke-width="1.2"/>
     <text x="12" y="20" font-size="10" font-weight="700" fill="#9e95be">WARMTH</text>
-    <text x="154" y="20" text-anchor="end" font-size="11" font-weight="800" fill="#f38ba8">37%</text>
+    <text x="154" y="20" text-anchor="end" font-size="11" font-weight="800" fill="#f38ba8">33%</text>
     <rect x="6" y="32" width="154" height="10" rx="5" fill="#22173d"/>
-    <rect x="6" y="32" width="57" height="10" rx="5" fill="#f38ba8"/>
+    <rect x="6" y="32" width="51" height="10" rx="5" fill="#f38ba8"/>
   </g>
 
   <!-- Energy / Mana -->
@@ -204,9 +204,9 @@
   <g transform="translate(650, 152)">
     <rect x="0" y="0" width="166" height="52" rx="9" fill="#120d24" stroke="#3b1f6e" stroke-width="1.2"/>
     <text x="12" y="20" font-size="10" font-weight="700" fill="#9e95be">BOND</text>
-    <text x="154" y="20" text-anchor="end" font-size="11" font-weight="800" fill="#a6e3a1">55%</text>
+    <text x="154" y="20" text-anchor="end" font-size="11" font-weight="800" fill="#a6e3a1">52%</text>
     <rect x="6" y="32" width="154" height="10" rx="5" fill="#22173d"/>
-    <rect x="6" y="32" width="84" height="10" rx="5" fill="#a6e3a1"/>
+    <rect x="6" y="32" width="80" height="10" rx="5" fill="#a6e3a1"/>
   </g>
 
   <!-- Evolution Roadmap -->
